@@ -17,7 +17,7 @@ Finally, the model's accuracy is calculated to evaluate its prediction performan
 ## 📊 Dataset
 
 - **Source:** Kaggle
-- **Dataset:** [Add your dataset name or link here]
+  
 
 ## ⚙️ Project Workflow
 
@@ -28,10 +28,6 @@ Finally, the model's accuracy is calculated to evaluate its prediction performan
 5. Make predictions using the trained model.
 6. Calculate the model's accuracy.
 
-## 📈 Results
-
-Add your model's accuracy and other relevant evaluation results here.
-
 ## 👨‍💻 Author
 
-Add your name and GitHub profile here. 
+Mustabshirah Bilal Dar 
